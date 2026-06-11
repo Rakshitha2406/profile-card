@@ -1,0 +1,80 @@
+body{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	background-color: lightblue;
+	margin: 0 auto;
+}
+#main-card{
+	box-sizing: border-box;
+	width: 400px;
+	background-color: #fff;
+	border-radius: 20px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+	padding: 20px;
+}
+.profile-img img{
+	border-radius: 100%;
+	margin: 0 auto;
+	width: 120px;
+	height: 120px;
+}
+h1{
+	text-align: center;
+}
+h2{
+	color: purple;
+	text-align: center;
+}
+p{
+	text-align: center;
+}
+.profile-two > ul{
+	display: flex;
+	box-sizing: border-box;
+	border-radius: 10px;
+	background-color: #f4f4f4;
+	align-items: flex-start;
+	flex-wrap: wrap;
+	list-style: none;
+	padding: 10px 10px;
+}
+button{
+	box-sizing: border-box;
+	width: 150px;
+	height: 50px;
+	border-radius: 15px;
+}
+button:hover{
+	background-color: yellow;
+	color: red;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+footer{
+	text-align: center;
+	color: gray;
+}
+.profile-three{
+	display: flex;
+	flex-wrap: nowrap;	
+	justify-content: space-between;
+}
+ul li{
+	box-sizing: border-box;
+	background-color: #dbeafe;
+	padding: 10px;
+	margin: 10px 10px;
+	border-radius: 10px;
+}
+.profile-img{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+	
+	
+
+	
+	
